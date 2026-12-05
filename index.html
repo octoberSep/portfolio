@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal portfolio website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="logo.jpg" class="logo">
+                <ul>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    
+               </ul>
+
+            </nav>
+            <div class="header-text">
+                
+                <p>Web Developer</p>
+                <h1>Hi, I'm<span>Saranya</span><br>Velayudhan</h1>
+            </div>
+        </div>
+    </div>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="user.jpg"My profile Photo">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hi, I'm Saranya V, a fresher web developer from Bengaluru. 
+                        I completed my Bachelor of Computer Applications (BCA) at MLACW in 2026, 
+                        and I enjoy debugging, solving problems logically, and turning user input into clear results.
+                        I work with HTML, CSS and basic JavaScript on the frontend, and Python, Java and 
+                        SQL on the backend. For my projects. I've also doing Meta's Programming with JavaScript course and also completed Google's 
+                        IT Support Professional Certificate. I'm a quick learner, a good communicator
+                        and a team player, and I'm now moving toward full stack development by learning modern web frameworks.
+                        I'm looking for a fresher web developer role where I can grow, work with a team and help build real products.</p>                
+                    <div class="tab-titles">
+                        <p class="tab-links active-links"onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links"onclick="opentab('education')">Education</p>
+                     </div>
+                     <div class="tab-contents active-tab"id="skills">
+                        <ul>
+                            <li><span>HTML</span><br>CSS</li>
+                            <li><span>JavaScript</span><br>Python</li>
+                            <li><span>java</span><br>MySQL</li>
+                        </ul>
+                     </div>
+                     <div class="tab-contents"id="education">
+                        <ul>
+                            <li><span>Maharani Lakshmi Ammanni College</span><br>BCA</li>
+                            <li><span>Maharani Lakshmi Ammanni College</span><br>PU</li>
+                            <li><span>Nirmala Rani High School</span><br>School</li>
+                        </ul>
+                     </div>
+                </div>
+
+            </div>
+         </div>
+    </div>
+
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+            <div>
+                <h2>Frontend Development</h2>
+                    <p> I work with HTML, CSS and basic JavaScript on the frontend.</p>
+                
+                </div>
+            <div>
+                <h2>Backend Development</h2>
+                    <p>I work with Python,Java and SQL on the backend.</p>
+                
+                </div>
+            <div>
+                <h2>Certifications</h2>
+                    <p><ul>IT Support Professional Certificate, Google</ul></p>
+                    <p><ul>Programming in javaScript by Meta</ul></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="work-1.jpg">
+                    <div class="layer">
+                        <h3>Bone Fracture Detection</h3>
+                        <p>I built a Python system that takes an X-ray, cleans it using image processing, 
+                        extracts features around the bone edges, and highlights areas where a fracture is likely. 
+                        I tested it on several images and kept debugging and tuning it to improve the results.</p>
+                    <a href="#"></a>
+                    </div>
+                </div>
+                   <div class="work">
+                    <img src="work-2.jpg">
+                     <div class="layer">
+                        <h3>Disease Prediction</h3>
+                        <p>I built a Python machine learning model that predicts likely diseases from symptoms 
+                            entered by the user. I trained it on a symptom dataset, tested its accuracy, and 
+                            improved it by tuning the model and cleaning the data. The output is a clear, 
+                            readable prediction.</p>
+                    <a href="#"></a>
+                 </div>
+                </div>
+                <div class="work">
+                    <img src="work-3.jpg">
+                     <div class="layer">
+                        <h3>Habit Tracker</h3>
+                        <p>I'm currently building a habit tracker as part of my internship. 
+                            It lets users add habits and track their progress, and I'm working on the 
+                            features.</p>
+                    <a href="#"></a>
+                    </div>
+                </div>
+             </div>
+             <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+<div id="contact">
+    <div class="container">
+        <div class="row">
+        <div class="contact-left">
+         <h1 class="sub-title">Contact Me</h1>
+            <p>      sarakiwikoo@gmail.com</p>
+            <p>      9739872379</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/charanya-october"><i class="fab fa-linkedin"></i></a>          
+            </div>
+            <a href="Saranya Resume (2).pdf"download class="btn btn2">Download CV</a>
+         </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © octoberSep. All rights reserved.</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-links");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-links");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+</body>
+</html>
